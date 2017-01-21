@@ -7,10 +7,10 @@ public class SqoopImport {
 		String status = SqoopConstants.RUNNING;
 		SqoopRequestDetails request = new SqoopRequestDetails();
 		request.setMappers(5);
-		request.setSourcetable("NC_PLN_AU_BAL_FACT");
-		request.setSourcedatabase("Q_AP_GNS_V72_V_I");
+		request.setSourcetable("vbcnvc");
+		request.setSourcedatabase("GNS_jhfhdg_V_I");
 		request.setSplitbycolumn("MEAS_PRD_COB_DT");
-		request.setUsername("GNS_DERV_NA_DEP_QA");
+		request.setUsername("GbnvbA");
 		request.setPassword("XXXXX");
 
 		request.setStoragetarget("/data");
