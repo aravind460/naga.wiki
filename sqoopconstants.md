@@ -8,7 +8,7 @@ public class SqoopConstants {
 	final static int PORT = 22;
 
 	final static String TERADATA_DRIVER_CLASS = "com.teradata.jdbc.TeraDriver";
-	final static String TERADATA_HOSTNAME = "EDWDEV.NAM.NSROOT.NET";
+	final static String TERADATA_HOSTNAME = "FDSFDAS";
 	final static String TERADATA_CONNECTION_PREFIX = "jdbc:teradata://";
 	final static String TERADATA_PORT = "20";
 
