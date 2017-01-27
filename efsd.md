@@ -1,1 +1,0 @@
-http://www.journaldev.com/246/java-program-to-run-shell-commands-on-ssh-enabled-system
